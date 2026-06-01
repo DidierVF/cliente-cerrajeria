@@ -1,0 +1,49 @@
+-necesito crear una página web para una microempresa dedicada a: cerrajería, con servicios de soldadura, puertas, rejas, gabinetes, marcos de ventanas, lámina y pintura para estructuras metálicas
+
+-debes entregarme código html con secciones de menú: inicio, quienes somos, servicios y contacto
+
+-contar con código css y javascript necesario para la estética y efectos visuales
+
+-redacta todos los códigos en el mismo html
+
+-organiza el código html por las mismas secciones del menú, separado con comentarios
+
+-la página debe ser responsiva para dispositivos móviles y computadoras
+
+-prioriza el uso de fuentes de texto de uso libre, con tamaños, estilo coherente a las actividades de la empresa, con colores agradables y cómodos de visualizar
+
+-el nombre de la empresa es: La Cerrajería
+
+-la paleta de colores es: #ffa500 , #232526 , #000000 , #ffffff
+
+-el header de la página debe contener el logo de la empresa (deja espacio para la imagen del logo) y las secciones del menú
+
+-en la sección de inicio debe haber un carrusel horizontal automático de 3 imágenes que ocupen el ancho total de la página web
+
+-en la sección de quienes somos debe ir una breve historia de la empresa junto a una imagen de la sede. abajo adicionar la misión y visión en forma de cards, una al lado de la otra
+
+-en la sección de servicios mostrar un carrusel estático horizontal de cards de 5 servicios
+
+--------en la sección de servicios mostrar un carrusel estático horizontal de cards de 4 productos
+
+--------posterior a los servicios debe ir un carrusel horizontal automático de logos de empresas aliadas
+
+-al iniciar la sección de contacto deben ir el horario de atención
+
+-posterior al horario, debe ir un formulario con campos: nombre, correo, mensaje y botón de envío. adicionar a un costado redes sociales como instagram, facebook, gmail y whatsapp (añadir espacio para los ínconos de estas redes sociales)
+
+-adicionar el mapa de localización de la empresa posterior al formulario
+
+-posterior al mapa, añadir un carrusel horizontal automático de cards con comentarios breves de clientes. que sean lo más reales posible
+
+-puedes redactar los textos con información genérica, ya que luego serán cambiadas por la info correcta
+
+-puedes insertar imágenes genéricas, ya que luego se adjuntarán las imágenes correctas
+
+-adjunta las api de whatsapp con número genérico, ya que luego serán cambiados a información real 
+
+-puedes suponer comentarios genéricos de clienes, ya que luego serán actualizados con información real
+
+-puedes suponer la ubicación en cualquier lugar de Cali, Colombia, ya que luego será corregido a la ubicación real
+
+-al finalizar el footer proteger derechos de autoria de la empresa y dar crédito de diseño a Didier Vargas (deja mi nombre enlazado al sitio web https://didiervargasf.com)
